@@ -1,0 +1,14 @@
+pandas
+faker
+boto3
+openpyxl
+pyarrow
+glob
+xlsxwriter
+python-dotenv
+pymysql
+sqlalchemy
+pymysql
+fastapi
+uvicorn[standard]
+pydantic
